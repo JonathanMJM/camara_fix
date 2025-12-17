@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- ... 权限不变 ... -->
+
+    <application
+        android:allowBackup="false"
+        android:label="Camera Service Patch"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:theme="@android:style/Theme.NoDisplay"
+        tools:ignore="MissingApplicationIcon">
+
+    <!-- ... meta-data 部分 ... -->
+
+    <meta-data
+        android:name="xposeddescription"
+        android:value="System compatibility patch for camera hardware service. Do not disable." />
+
+    <!-- ... -->
+
+    </application>
+</manifest>
